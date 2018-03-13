@@ -1,12 +1,12 @@
 ## Create a Fusion Table of (latitude, longitude) locations
 * Use file containing locations to create a [fusion table](https://support.google.com/fusiontables/answer/2571232?hl=en&authuser=1)
 * _Note:_ the fusion table must be created under the email address that is associated with your GEE account OR you can share the fusion table with the email address associated with a GEE account
-* Select <Change> from the drop down menu from either column name (latitude or longitude)
-* Select <Location> for <Type>
-* Check <Two column location>
-* Ensure <Latitude> and <Longitude> have the correct column names
-* Select <Save>
-* View locations on a map by selecting <Map of ...> tab on the main page (points should show up on the map if properly saved)  
+* Select _Change_ from the drop down menu from either column name (latitude or longitude)
+* Select _Location_ for _Type_
+* Check _Two column location_
+* Ensure _Latitude_ and _Longitude_ have the correct column names
+* Select _Save_
+* View locations on a map by selecting _Map of ..._ tab on the main page (points should show up on the map if properly saved)  
 ## Import Fusion Table into GEE
-* Extract docid from Fusion Table link <docid=1Jfbca8XcjExF8Yi-7t4aArcDvrGJQ0f3eG7GwsWO>
+* Extract docid from Fusion Table link _docid=1Jfbca8XcjExF8Yi-7t4aArcDvrGJQ0f3eG7GwsWO_
 * In GEE, create a feature collection variable ` variable points = ee.FeatureCollection('ft:1Jfbca8XcjExF8Yi-7t4aArcDvrGJQ0f3eG7GwsWO');`
