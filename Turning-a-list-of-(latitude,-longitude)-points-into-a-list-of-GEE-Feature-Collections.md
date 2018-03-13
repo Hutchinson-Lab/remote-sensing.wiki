@@ -11,4 +11,4 @@
 * Extract docid from Fusion Table link _docid=1Jfbca8XcjExF8Yi-7t4aArcDvrGJQ0f3eG7GwsWO_
 * In GEE, create a feature collection variable ` variable points = ee.FeatureCollection('ft:1Jfbca8XcjExF8Yi-7t4aArcDvrGJQ0f3eG7GwsWO');`
 ## Export Feature Collection as a .csv
-*  Using the script [export_feature_collection.js](https://github.com/Hutchinson-Lab/remote_sensing/blob/master/GEE_scripts/export_feature_collection.js) export the feature collection as a .csv 
+*  Using the script [export_feature_collection.js](https://github.com/Hutchinson-Lab/remote_sensing/blob/master/GEE_scripts/export_feature_collection.js) to export the feature collection as a .csv 
