@@ -1,6 +1,6 @@
 ## Create a Fusion Table of (latitude, longitude) locations
 * Start with a .csv of locations where each row is a location with separate latitude and longitude columns
-  * [export_points_random.js](https://github.com/hopkinslaurel/GEE_scripts/blob/master/export_points_random.js) creates a random sample of points for a given region
+  * [export_randomly_sampled_points.js](https://github.com/Hutchinson-Lab/remote-sensing/blob/master/GEE_scripts/export_randomly_sampled_points.js) creates a random sample of points for a given region
 * Use the location .csv create a [fusion table](https://support.google.com/fusiontables/answer/2571232?hl=en&authuser=1)
   * _Note:_ the fusion table must be created under the email address that is associated with your GEE account OR you can share the fusion table with the email address associated with a GEE account
 *From the fusion table
