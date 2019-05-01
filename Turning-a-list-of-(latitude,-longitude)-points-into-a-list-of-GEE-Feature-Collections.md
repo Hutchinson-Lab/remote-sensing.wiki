@@ -3,7 +3,7 @@
   * [export_randomly_sampled_points.js](https://github.com/Hutchinson-Lab/remote-sensing/blob/master/GEE_scripts/export_randomly_sampled_points.js) creates a random sample of points for a given region
 * Use the location .csv create a [fusion table](https://support.google.com/fusiontables/answer/2571232?hl=en&authuser=1)
   * _Note:_ the fusion table must be created under the email address that is associated with your GEE account OR you can share the fusion table with the email address associated with a GEE account
-*From the fusion table
+* From the fusion table
   * Select _Change_ from the drop down menu from either column name (latitude or longitude)
   * Select _Location_ for _Type_
   * Check _Two column location_
